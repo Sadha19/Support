@@ -1,0 +1,20 @@
+[12:17:49] Error: Home directory not found
+    at getDirectory (/usr/lib/code-server/lib/vscode/node_modules/@vscode/deviceid/dist/storage.js:40:15)
+    at Object.setDeviceId (/usr/lib/code-server/lib/vscode/node_modules/@vscode/deviceid/dist/storage.js:76:28)
+    at Module.getDeviceId (/usr/lib/code-server/lib/vscode/node_modules/@vscode/deviceid/dist/devdeviceid.js:46:23)
+    at async rF (file:///usr/lib/code-server/lib/vscode/out/server-main.js:78:20409)
+    at async Promise.all (index 4)
+    at async DB (file:///usr/lib/code-server/lib/vscode/out/server-main.js:194:413)
+    at async jB (file:///usr/lib/code-server/lib/vscode/out/server-main.js:195:1392)
+File not found: /usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+[12:30:05] Error: Home directory not found
+    at getDirectory (/usr/lib/code-server/lib/vscode/node_modules/@vscode/deviceid/dist/storage.js:40:15)
+    at Object.setDeviceId (/usr/lib/code-server/lib/vscode/node_modules/@vscode/deviceid/dist/storage.js:76:28)
+    at Module.getDeviceId (/usr/lib/code-server/lib/vscode/node_modules/@vscode/deviceid/dist/devdeviceid.js:46:23)
+    at async rF (file:///usr/lib/code-server/lib/vscode/out/server-main.js:78:20409)
+    at async Promise.all (index 4)
+    at async DB (file:///usr/lib/code-server/lib/vscode/out/server-main.js:194:413)
+    at async jB (file:///usr/lib/code-server/lib/vscode/out/server-main.js:195:1392)
+File not found: /usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js

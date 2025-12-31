@@ -1,0 +1,31 @@
+{
+    "typescript.validate.enable": false,
+    "javascript.validate.enable": false,
+    "typescript.tsserver.maxTsServerMemory": 100,
+    "typescript.suggest.enabled": false,
+    "json.validate.enable": false,
+    "css.validate": false,
+    "html.validate.scripts": false,
+    "files.watcherExclude": {
+      "**/.git/objects/**": true,
+      "**/node_modules/**": true,
+      "**/tmp/**": true,
+      "**/.cache/**": true,
+      "**/dist/**": true,
+      "**/build/**": true,
+      "**/.next/**": true
+    },
+    "telemetry.telemetryLevel": "off",
+    "extensions.autoUpdate": false,
+    "extensions.autoCheckUpdates": false,
+    "workbench.startupEditor": "none",
+    "security.workspace.trust.enabled": false,
+    "security.workspace.trust.startupPrompt": "never",
+    "editor.minimap.enabled": false,
+    "editor.quickSuggestions": {
+      "other": false,
+      "comments": false,
+      "strings": false
+    },
+    "security.workspace.trust.enabled": false
+  }

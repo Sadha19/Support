@@ -1,0 +1,2 @@
+{"t":{"$date":"2025-12-31T12:25:56.431Z"},"s":"I","c":"MONGODB-MCP","id":1006001,"ctx":"streamableHttpTransport","msg":"Server started on http://0.0.0.0:8020"}
+{"t":{"$date":"2025-12-31T12:25:56.432Z"},"s":"W","c":"MONGODB-MCP","id":1006009,"ctx":"streamableHttpTransport","msg":"Binding to 0.0.0.0 can expose the MCP Server to the entire local network, which allows other devices on the same network to potentially access the MCP Server. This is a security risk and could allow unauthorized access to your database context."}

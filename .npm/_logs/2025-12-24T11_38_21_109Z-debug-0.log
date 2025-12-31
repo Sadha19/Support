@@ -1,0 +1,17 @@
+0 verbose cli /usr/bin/node /usr/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.19.6
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/root/.npmrc
+5 silly config load:file:/usr/etc/npmrc
+6 verbose title npm bin
+7 verbose argv "bin" "--global"
+8 verbose logfile logs-max:10 dir:/root/.npm/_logs/2025-12-24T11_38_21_109Z-
+9 verbose logfile /root/.npm/_logs/2025-12-24T11_38_21_109Z-debug-0.log
+10 silly logfile done cleaning log files
+11 verbose cwd /usr/lib/node_modules/yarn
+12 verbose os Linux 6.1.0-40-cloud-arm64
+13 verbose node v20.19.6
+14 verbose npm  v10.8.2
+15 verbose exit 1
+16 verbose code 1

@@ -1,0 +1,40 @@
+[2025-12-31T12:17:45.952Z] info  code-server 4.107.0 ac7322ce566a5dc99c60d92180375329f0bbd759
+[2025-12-31T12:17:45.954Z] info  Using user-data-dir /root/.local/share/code-server
+[2025-12-31T12:17:45.963Z] info  Using config file /root/.config/code-server/config.yaml
+[2025-12-31T12:17:45.963Z] info  HTTP server listening on http://0.0.0.0:8080/
+[2025-12-31T12:17:45.963Z] info    - Authentication is enabled
+[2025-12-31T12:17:45.963Z] info      - Using password from $PASSWORD
+[2025-12-31T12:17:45.963Z] info    - Not serving HTTPS
+[2025-12-31T12:17:45.963Z] info  Session server listening on /root/.local/share/code-server/code-server-ipc.sock
+[12:17:49] 
+
+
+
+
+[reconnection-grace-time] No CLI argument provided, using default: 10800000ms (10800s)
+[12:17:49] Extension host agent started.
+[12:18:05] [127.0.0.1][3b0bb3ba][ManagementConnection] New connection established.
+[12:18:08] [127.0.0.1][930fa6f0][ExtensionHostConnection] New connection established.
+[12:18:08] [127.0.0.1][930fa6f0][ExtensionHostConnection] <2855> Launched Extension Host Process.
+[12:18:09] [127.0.0.1][930fa6f0][ExtensionHostConnection] <2855> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+[2025-12-31T12:30:04.339Z] info  code-server 4.107.0 ac7322ce566a5dc99c60d92180375329f0bbd759
+[2025-12-31T12:30:04.342Z] info  Using user-data-dir /root/.local/share/code-server
+[2025-12-31T12:30:04.350Z] info  Using config file /root/.config/code-server/config.yaml
+[2025-12-31T12:30:04.350Z] info  HTTP server listening on http://0.0.0.0:8080/
+[2025-12-31T12:30:04.350Z] info    - Authentication is enabled
+[2025-12-31T12:30:04.350Z] info      - Using password from $PASSWORD
+[2025-12-31T12:30:04.350Z] info    - Not serving HTTPS
+[2025-12-31T12:30:04.351Z] info  Session server listening on /root/.local/share/code-server/code-server-ipc.sock
+[12:30:05] 
+
+
+
+
+[reconnection-grace-time] No CLI argument provided, using default: 10800000ms (10800s)
+[12:30:05] Extension host agent started.
+[12:30:12] [127.0.0.1][1e34dcca][ManagementConnection] New connection established.
+[12:30:16] [127.0.0.1][bc98f0ba][ExtensionHostConnection] New connection established.
+[12:30:16] [127.0.0.1][bc98f0ba][ExtensionHostConnection] <719> Launched Extension Host Process.
+[12:30:16] [127.0.0.1][bc98f0ba][ExtensionHostConnection] <719> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+

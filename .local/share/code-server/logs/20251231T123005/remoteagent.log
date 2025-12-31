@@ -1,0 +1,19 @@
+2025-12-31 12:30:05.913 [info] 
+
+
+
+
+2025-12-31 12:30:05.913 [error] Error: Home directory not found
+    at getDirectory (/usr/lib/code-server/lib/vscode/node_modules/@vscode/deviceid/dist/storage.js:40:15)
+    at Object.setDeviceId (/usr/lib/code-server/lib/vscode/node_modules/@vscode/deviceid/dist/storage.js:76:28)
+    at Module.getDeviceId (/usr/lib/code-server/lib/vscode/node_modules/@vscode/deviceid/dist/devdeviceid.js:46:23)
+    at async rF (file:///usr/lib/code-server/lib/vscode/out/server-main.js:78:20409)
+    at async Promise.all (index 4)
+    at async DB (file:///usr/lib/code-server/lib/vscode/out/server-main.js:194:413)
+    at async jB (file:///usr/lib/code-server/lib/vscode/out/server-main.js:195:1392)
+2025-12-31 12:30:05.923 [info] Extension host agent started.
+2025-12-31 12:30:12.294 [info] [127.0.0.1][1e34dcca][ManagementConnection] New connection established.
+2025-12-31 12:30:16.584 [info] [127.0.0.1][bc98f0ba][ExtensionHostConnection] New connection established.
+2025-12-31 12:30:16.620 [info] [127.0.0.1][bc98f0ba][ExtensionHostConnection] <719> Launched Extension Host Process.
+2025-12-31 12:30:16.815 [info] [127.0.0.1][bc98f0ba][ExtensionHostConnection] <719> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+

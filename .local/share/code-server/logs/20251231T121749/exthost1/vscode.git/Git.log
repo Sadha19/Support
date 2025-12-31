@@ -1,0 +1,67 @@
+2025-12-31 12:18:12.940 [info] [main] Log level: Info
+2025-12-31 12:18:12.940 [info] [main] Validating found git in: "git"
+2025-12-31 12:18:12.940 [info] [main] Using git "2.39.5" from "git"
+2025-12-31 12:18:12.940 [info] [Model][doInitialScan] Initial repository scan started
+2025-12-31 12:18:12.940 [info] > git rev-parse --show-toplevel [1ms]
+2025-12-31 12:18:12.940 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [3ms]
+2025-12-31 12:18:12.940 [info] [Model][openRepository] Opened repository (path): /app
+2025-12-31 12:18:12.940 [info] [Model][openRepository] Opened repository (real path): /app
+2025-12-31 12:18:12.940 [info] [Model][openRepository] Opened repository (kind): repository
+2025-12-31 12:18:12.940 [info] > git config --get commit.template [2ms]
+2025-12-31 12:18:12.940 [info] [Git][getRemotes] No remotes found in the git config file
+2025-12-31 12:18:12.940 [info] > git rev-parse --show-toplevel [4ms]
+2025-12-31 12:18:12.940 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-12-31 12:18:12.940 [info] > git status -z -uall [3ms]
+2025-12-31 12:18:12.940 [info] > git rev-parse --show-toplevel [7ms]
+2025-12-31 12:18:12.940 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-12-31 12:18:12.940 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-12-31 12:18:12.940 [info] > git config --get commit.template [3ms]
+2025-12-31 12:18:12.940 [info] > git rev-parse --show-toplevel [6ms]
+2025-12-31 12:18:12.940 [info] > git config --get --local branch.main.vscode-merge-base [1ms]
+2025-12-31 12:18:12.940 [warning] [Git][config] git config failed: Failed to execute git
+2025-12-31 12:18:12.940 [info] [Git][getRemotes] No remotes found in the git config file
+2025-12-31 12:18:12.940 [info] > git rev-parse --show-toplevel [3ms]
+2025-12-31 12:18:12.940 [info] > git reflog main --grep-reflog=branch: Created from *. [5ms]
+2025-12-31 12:18:12.940 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-12-31 12:18:12.940 [info] > git status -z -uall [2ms]
+2025-12-31 12:18:12.940 [info] > git rev-parse --show-toplevel [4ms]
+2025-12-31 12:18:12.940 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-12-31 12:18:12.940 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-12-31 12:18:13.473 [info] > git check-ignore -v -z --stdin [1ms]
+2025-12-31 12:18:26.080 [info] > git check-ignore -v -z --stdin [1ms]
+2025-12-31 12:18:27.706 [info] > git check-ignore -v -z --stdin [2ms]
+2025-12-31 12:18:30.381 [info] > git show --textconv :.emergent/markers/.bootstrap-complete [3ms]
+2025-12-31 12:18:30.382 [info] > git ls-files --stage -- .emergent/markers/.bootstrap-complete [2ms]
+2025-12-31 12:18:30.385 [info] > git cat-file -s e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 [2ms]
+2025-12-31 12:20:22.563 [info] [Git][getRemotes] No remotes found in the git config file
+2025-12-31 12:20:22.564 [info] > git config --get commit.template [3ms]
+2025-12-31 12:20:22.564 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2025-12-31 12:20:22.569 [info] > git status -z -uall [3ms]
+2025-12-31 12:20:22.570 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-12-31 12:20:22.943 [info] > git ls-files --stage -- .emergent/markers/.bootstrap-complete [1ms]
+2025-12-31 12:20:22.947 [info] > git cat-file -s e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 [1ms]
+2025-12-31 12:20:23.233 [info] > git show --textconv :.emergent/markers/.bootstrap-complete [1ms]
+2025-12-31 12:22:47.884 [info] [Git][getRemotes] No remotes found in the git config file
+2025-12-31 12:22:47.887 [info] > git config --get commit.template [3ms]
+2025-12-31 12:22:47.887 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2025-12-31 12:22:47.894 [info] > git status -z -uall [4ms]
+2025-12-31 12:22:47.894 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-12-31 12:22:48.172 [info] > git ls-files --stage -- .emergent/markers/.bootstrap-complete [1ms]
+2025-12-31 12:22:48.175 [info] > git cat-file -s e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 [1ms]
+2025-12-31 12:22:48.463 [info] > git show --textconv :.emergent/markers/.bootstrap-complete [2ms]
+2025-12-31 12:22:59.616 [info] [Git][getRemotes] No remotes found in the git config file
+2025-12-31 12:22:59.616 [info] > git config --get commit.template [3ms]
+2025-12-31 12:22:59.617 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2025-12-31 12:22:59.703 [info] > git status -z -uall [80ms]
+2025-12-31 12:22:59.704 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-12-31 12:22:59.999 [info] > git ls-files --stage -- .emergent/markers/.bootstrap-complete [1ms]
+2025-12-31 12:23:00.003 [info] > git cat-file -s e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 [1ms]
+2025-12-31 12:23:00.312 [info] > git show --textconv :.emergent/markers/.bootstrap-complete [1ms]
+2025-12-31 12:23:04.506 [info] > git ls-files --stage -- .emergent/markers/.bootstrap-complete [1ms]
+2025-12-31 12:23:04.510 [info] > git cat-file -s e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 [1ms]
+2025-12-31 12:23:04.711 [info] [Git][getRemotes] No remotes found in the git config file
+2025-12-31 12:23:04.711 [info] > git config --get commit.template [3ms]
+2025-12-31 12:23:04.712 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-12-31 12:23:04.717 [info] > git status -z -uall [3ms]
+2025-12-31 12:23:04.718 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-12-31 12:23:04.796 [info] > git show --textconv :.emergent/markers/.bootstrap-complete [1ms]
