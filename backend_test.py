@@ -177,12 +177,14 @@ class SupportTicketAPITester:
             "remarks": "Test remarks"
         }
         
+        # Create ticket using form data (not JSON)
         success, create_response = self.run_test(
             "Create Ticket",
             "POST",
             "tickets",
             200,
-            data=ticket_data
+            data=ticket_data,
+            files={}  # Empty files dict to trigger form data mode
         )
         
         if not success:
