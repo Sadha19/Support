@@ -229,7 +229,7 @@ class SupportTicketAPITester:
             f"tickets/{ticket_id}",
             200,
             data=update_data,
-            files={}  # Empty files dict to trigger form data mode
+            use_form_data=True
         )
         
         if success:
