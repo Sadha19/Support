@@ -222,12 +222,14 @@ class SupportTicketAPITester:
             "remarks": "Updated remarks for testing"
         }
         
+        # Update ticket using form data
         success, update_response = self.run_test(
             "Update Ticket",
             "PUT",
             f"tickets/{ticket_id}",
             200,
-            data=update_data
+            data=update_data,
+            files={}  # Empty files dict to trigger form data mode
         )
         
         if success:
