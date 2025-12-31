@@ -29,7 +29,7 @@ class SupportTicketAPITester:
             "details": details
         })
 
-    def run_test(self, name, method, endpoint, expected_status, data=None, files=None):
+    def run_test(self, name, method, endpoint, expected_status, data=None, files=None, use_form_data=False):
         """Run a single API test"""
         url = f"{self.api_url}/{endpoint}"
         headers = self.headers.copy()
@@ -44,14 +44,14 @@ class SupportTicketAPITester:
             if method == 'GET':
                 response = requests.get(url, headers=headers, timeout=30)
             elif method == 'POST':
-                if files:
+                if files or use_form_data:
                     # Remove Content-Type for multipart/form-data
                     headers.pop('Content-Type', None)
                     response = requests.post(url, data=data, files=files, headers=headers, timeout=30)
                 else:
                     response = requests.post(url, json=data, headers=headers, timeout=30)
             elif method == 'PUT':
-                if files:
+                if files or use_form_data:
                     headers.pop('Content-Type', None)
                     response = requests.put(url, data=data, files=files, headers=headers, timeout=30)
                 else:
